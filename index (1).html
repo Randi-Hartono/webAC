@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Service AC Medan</title>
+<meta name="description" content="Jasa Service AC Medan">
+<style>
+body{margin:0;font-family:Arial;background:#f5f7fb;color:#333}
+header{background:#0b7dda;color:#fff;padding:50px 20px;text-align:center}
+.btn{display:inline-block;background:#25D366;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold}
+section{max-width:900px;margin:auto;padding:35px 20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.card{background:#fff;padding:18px;border-radius:10px;box-shadow:0 2px 8px #0002}
+.price{background:#eef7ff;padding:15px;border-radius:10px}
+footer{background:#222;color:#fff;text-align:center;padding:20px}
+.float{position:fixed;right:20px;bottom:20px;background:#25D366;color:#fff;padding:15px 18px;border-radius:50px;text-decoration:none}
+input,textarea,select{width:100%;padding:10px;margin:8px 0}
+button{width:100%;padding:12px;background:#25D366;color:#fff;border:0;border-radius:8px}
+</style></head>
+<body>
+<header>
+<h1>❄ Service AC Medan</h1>
+<p>Cuci AC • Service AC • Isi Freon • Bongkar Pasang AC</p>
+<a class="btn" href="https://wa.me/6281234567890?text=Halo%20Admin%20Service%20AC%20Medan.%0ASaya%20ingin%20bertanya%20mengenai%20service%20AC." target="_blank">Chat WhatsApp</a>
+</header>
+<section>
+<h2>Layanan Kami</h2>
+<div class="grid">
+<div class="card"><h3>❄ Cuci AC</h3><p>Mulai Rp60.000</p></div>
+<div class="card"><h3>🔧 Service AC</h3><p>Perbaikan berbagai kerusakan.</p></div>
+<div class="card"><h3>🧊 Isi Freon</h3><p>R22 • R32 • R410A</p></div>
+<div class="card"><h3>🏠 Bongkar Pasang</h3><p>Pemasangan & pemindahan AC.</p></div>
+</div>
+</section>
+<section class="price">
+<h2>Pesan Sekarang</h2>
+<input id="nama" placeholder="Nama">
+<input id="alamat" placeholder="Alamat">
+<select id="layanan"><option>Cuci AC</option><option>Service AC</option><option>Isi Freon</option><option>Bongkar Pasang AC</option></select>
+<textarea id="keluhan" placeholder="Keluhan AC"></textarea>
+<button onclick="kirim()">Kirim ke WhatsApp</button>
+</section>
+<section><h2>Kontak</h2>
+<p>📞 0858344409070</p>
+<p>🕘 Senin - Sabtu | 08.00 - 17.00 WIB</p>
+<p><a href="https://facebook.com/usernameanda" target="_blank">Facebook Kami</a></p>
+</section>
+<footer>© 2026 Service AC Medan</footer>
+<a class="float" href="https://wa.me/6285834440907?text=Halo%20Admin%20Service%20AC%20Medan" target="_blank">💬 WA</a>
+<script>
+function kirim(){
+let p=`Halo Admin Service AC Medan.
+
+Nama: ${nama.value}
+Alamat: ${alamat.value}
+Layanan: ${layanan.value}
+Keluhan: ${keluhan.value}
+
+Mohon informasi harga dan jadwal. Terima kasih.`;
+window.open("https://wa.me/6285834440907?text="+encodeURIComponent(p));
+}
+</script>
+</body></html>
